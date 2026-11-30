@@ -3,9 +3,9 @@
 Save long commands under short names.
 
 ```sh
-./cmd-installer.sh gidcraft_mcp_up "gridcraft --control 6969"
-gidcraft_mcp_up            # runs: gridcraft --control 6969
-gidcraft_mcp_up --verbose  # runs: gridcraft --control 6969 --verbose
+./cmd-installer.sh gridcraft-mcp "gridcraft --control 6969"
+gridcraft-mcp            # runs: gridcraft --control 6969
+gridcraft-mcp --verbose  # runs: gridcraft --control 6969 --verbose
 ```
 
 - One POSIX `sh` script that works on Debian/Ubuntu (`dash`) and RHEL/Fedora (`bash`).
@@ -42,7 +42,7 @@ Names may use letters, digits, `.`, `_` and `-`, and must start with a letter or
 ├── env.sh                  # adds bin/ to PATH (only once)
 └── bin/
     ├── cmd-installer       # after self-install
-    └── gidcraft_mcp_up     # one small wrapper script per command
+    └── gridcraft-mcp     # one small wrapper script per command
 ```
 
 Each wrapper looks like this:
